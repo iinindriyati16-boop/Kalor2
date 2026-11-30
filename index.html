@@ -1,0 +1,2034 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bahan Ajar IPA Interaktif — Suhu dan Pengukurannya (Kelas VII SMP) | Ibu Iin Indriyati</title>
+    <style>
+        /* =========================================================================
+           1. VARIABEL DESAIN ILMIAH (BIRU-TEAL & AKSEN HANGAT/DINGIN, OFFLINE-READY)
+           ========================================================================= */
+        :root {
+            --primary: #0f766e;          /* Teal Ilmiah Utama */
+            --primary-dark: #115e59;
+            --primary-light: #f0fdfa;
+            --primary-border: #99f6e4;
+            --blue-sci: #0369a1;         /* Biru Sains */
+            --blue-light: #f0f9ff;
+            --blue-border: #bae6fd;
+            --warm-accent: #ea580c;      /* Aksen Panas */
+            --warm-light: #fff7ed;
+            --warm-border: #fed7aa;
+            --cool-accent: #0284c7;      /* Aksen Dingin */
+            --success: #16a34a;
+            --success-bg: #f0fdf4;
+            --danger: #dc2626;
+            --danger-bg: #fef2f2;
+            --bg-page: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border-subtle: #e2e8f0;
+            --radius-lg: 18px;
+            --radius-md: 12px;
+            --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.05);
+            --shadow-md: 0 8px 24px rgba(15, 118, 110, 0.1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(135deg, #f0fdfa 0%, #f8fafc 48%, #f0f9ff 100%);
+            color: var(--text-main);
+            line-height: 1.65;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        /* =========================================================================
+           2. HEADER & NAVIGASI TAB RESPONSIF
+           ========================================================================= */
+        header {
+            background: linear-gradient(120deg, #115e59 0%, #0f766e 50%, #0369a1 100%);
+            color: #ffffff;
+            padding: 1.25rem 1rem;
+            box-shadow: 0 4px 20px rgba(17, 94, 89, 0.25);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .brand-wrap {
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+        }
+
+        .brand-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 15px;
+            background: rgba(255, 255, 255, 0.16);
+            border: 1.5px solid rgba(255, 255, 255, 0.38);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.85rem;
+            flex-shrink: 0;
+        }
+
+        .kurikulum-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            padding: 0.15rem 0.7rem;
+            border-radius: 999px;
+            font-size: 0.73rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            margin-bottom: 0.25rem;
+        }
+
+        .header-title {
+            font-size: 1.32rem;
+            font-weight: 800;
+            line-height: 1.25;
+        }
+
+        .teacher-credit {
+            font-size: 0.86rem;
+            margin-top: 0.25rem;
+            color: #ccfbf1;
+        }
+
+        .teacher-credit strong {
+            background: #fef08a;
+            color: #115e59;
+            padding: 0.15rem 0.65rem;
+            border-radius: 6px;
+            font-weight: 800;
+        }
+
+        .btn-print {
+            background: rgba(255, 255, 255, 0.18);
+            color: #ffffff;
+            border: 1.5px solid rgba(255, 255, 255, 0.48);
+            padding: 0.6rem 1rem;
+            border-radius: 11px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            transition: all 0.2s;
+        }
+
+        .btn-print:hover {
+            background: #ffffff;
+            color: var(--primary-dark);
+        }
+
+        .nav-tabs {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.5rem;
+            background: rgba(15, 23, 42, 0.24);
+            padding: 0.4rem;
+            border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            color: #e2e8f0;
+            padding: 0.65rem 0.75rem;
+            border-radius: 10px;
+            font-size: 0.84rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            text-align: center;
+        }
+
+        .tab-btn:hover {
+            background: rgba(255, 255, 255, 0.14);
+            color: #ffffff;
+        }
+
+        .tab-btn.active {
+            background: #ffffff;
+            color: var(--primary-dark);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.16);
+        }
+
+        /* =========================================================================
+           3. KONTEN UTAMA, KARTU, TABEL & RUMUS
+           ========================================================================= */
+        main {
+            flex: 1;
+            padding: 1.75rem 1rem 3rem;
+        }
+
+        .tab-panel {
+            display: none;
+            animation: fadeIn 0.35s ease;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-subtle);
+            margin-bottom: 1.5rem;
+        }
+
+        .pill {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.24rem 0.75rem;
+            border-radius: 999px;
+            margin-bottom: 0.5rem;
+        }
+
+        .pill-teal { background: var(--primary-light); color: var(--primary); border: 1px solid var(--primary-border); }
+        .pill-blue { background: var(--blue-light); color: var(--blue-sci); border: 1px solid var(--blue-border); }
+        .pill-warm { background: var(--warm-light); color: var(--warm-accent); border: 1px solid var(--warm-border); }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.06rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 0.4rem;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.25rem;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.1rem;
+        }
+
+        .callout-teal {
+            background: var(--primary-light);
+            border: 1.5px solid var(--primary-border);
+            border-radius: var(--radius-md);
+            padding: 1.1rem;
+            color: #134e4a;
+        }
+
+        .callout-blue {
+            background: var(--blue-light);
+            border: 1.5px solid var(--blue-border);
+            border-radius: var(--radius-md);
+            padding: 1.1rem;
+            color: #0c4a6e;
+        }
+
+        .callout-warm {
+            background: var(--warm-light);
+            border: 1.5px solid var(--warm-border);
+            border-radius: var(--radius-md);
+            padding: 1.1rem;
+            color: #7c2d12;
+        }
+
+        .formula-box {
+            background: #ffffff;
+            border: 2px dashed var(--primary);
+            border-radius: 12px;
+            padding: 0.85rem 1rem;
+            text-align: center;
+            font-family: 'Cambria Math', 'Times New Roman', serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin: 0.75rem 0;
+        }
+
+        /* Tabel Ilmiah Rapi */
+        .table-wrap {
+            overflow-x: auto;
+            margin-top: 0.75rem;
+            border-radius: 12px;
+            border: 1px solid #cbd5e1;
+        }
+
+        table.sci-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.85rem;
+            background: #ffffff;
+        }
+
+        table.sci-table th {
+            background: var(--primary-dark);
+            color: #ffffff;
+            padding: 0.65rem 0.85rem;
+            text-align: left;
+            font-weight: 700;
+        }
+
+        table.sci-table td {
+            padding: 0.65rem 0.85rem;
+            border-bottom: 1px solid #e2e8f0;
+            vertical-align: top;
+        }
+
+        table.sci-table tr:nth-child(even) td {
+            background: #f8fafc;
+        }
+
+        .type-chip {
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 0.9rem;
+        }
+
+        /* =========================================================================
+           4. TAB 2: LAB VIRTUAL TERMOMETER 4 SKALA & TERMOMETER X
+           ========================================================================= */
+        .lab-section {
+            background: linear-gradient(135deg, #f0fdfa 0%, #ffffff 55%, #f0f9ff 100%);
+            border: 2px solid #5eead4;
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .preset-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 0.85rem 0 1rem;
+        }
+
+        .btn-preset {
+            border: 1.5px solid #cbd5e1;
+            background: #ffffff;
+            color: #1e293b;
+            padding: 0.5rem 0.9rem;
+            border-radius: 10px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        .btn-preset:hover {
+            border-color: var(--primary);
+            background: var(--primary-light);
+            color: var(--primary-dark);
+        }
+
+        .slider-panel {
+            background: #ffffff;
+            border: 1.5px solid #99f6e4;
+            border-radius: 14px;
+            padding: 1rem 1.25rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .slider-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.5rem;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .temp-status-pill {
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 800;
+        }
+
+        input[type="range"].thermo-slider {
+            width: 100%;
+            height: 10px;
+            border-radius: 6px;
+            background: linear-gradient(90deg, #0284c7 0%, #14b8a6 45%, #f59e0b 75%, #dc2626 100%);
+            outline: none;
+            cursor: pointer;
+        }
+
+        /* 4 Visualisasi Tabung Termometer */
+        .thermo-4-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .thermo-card {
+            background: #0f172a;
+            color: #f8fafc;
+            border-radius: 16px;
+            padding: 1rem 0.75rem;
+            text-align: center;
+            border: 1.5px solid #334155;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .thermo-scale-name {
+            font-size: 0.88rem;
+            font-weight: 800;
+            letter-spacing: 0.03em;
+            margin-bottom: 0.15rem;
+        }
+
+        .thermo-points {
+            font-size: 0.7rem;
+            color: #94a3b8;
+            margin-bottom: 0.65rem;
+        }
+
+        .thermo-tube-wrap {
+            position: relative;
+            width: 54px;
+            height: 195px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-end;
+            margin: 0.25rem 0 0.75rem;
+        }
+
+        .thermo-stem {
+            width: 18px;
+            height: 165px;
+            background: rgba(255, 255, 255, 0.14);
+            border: 2px solid #cbd5e1;
+            border-bottom: none;
+            border-radius: 10px 10px 0 0;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+        }
+
+        .thermo-mercury-fill {
+            width: 100%;
+            height: 50%;
+            background: linear-gradient(180deg, #f97316 0%, #dc2626 100%);
+            transition: height 0.2s ease, background 0.25s ease;
+        }
+
+        .thermo-bulb {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: #dc2626;
+            border: 2px solid #cbd5e1;
+            margin-top: -3px;
+            box-shadow: 0 0 12px rgba(220, 38, 38, 0.6);
+            transition: background 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .thermo-readout {
+            font-size: 1.35rem;
+            font-weight: 900;
+            color: #fef08a;
+            margin-top: 0.2rem;
+        }
+
+        .thermo-formula-mini {
+            font-size: 0.72rem;
+            color: #cbd5e1;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 0.35rem 0.5rem;
+            border-radius: 8px;
+            margin-top: 0.5rem;
+            width: 100%;
+        }
+
+        /* Simulasi 2: Kalibrasi Termometer X */
+        .termox-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.25fr;
+            gap: 1.25rem;
+            align-items: stretch;
+        }
+
+        .termox-inputs {
+            background: #ffffff;
+            border: 1.5px solid #bae6fd;
+            border-radius: 14px;
+            padding: 1.15rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+        }
+
+        .input-row label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #0c4a6e;
+            margin-bottom: 0.3rem;
+        }
+
+        .input-row input[type="number"] {
+            width: 100%;
+            padding: 0.55rem 0.75rem;
+            border-radius: 9px;
+            border: 1.5px solid #7dd3fc;
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #0f172a;
+            background: #f0f9ff;
+        }
+
+        .termox-output {
+            background: #0f172a;
+            color: #f8fafc;
+            border-radius: 14px;
+            padding: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .termox-steps {
+            background: rgba(255, 255, 255, 0.08);
+            border-left: 3.5px solid #38bdf8;
+            padding: 0.85rem 1rem;
+            border-radius: 0 10px 10px 0;
+            font-size: 0.84rem;
+            line-height: 1.6;
+            margin: 0.75rem 0;
+        }
+
+        .termox-4-badges {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.5rem;
+        }
+
+        .tx-badge {
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 10px;
+            padding: 0.55rem 0.4rem;
+            text-align: center;
+        }
+
+        .tx-badge span {
+            display: block;
+            font-size: 0.7rem;
+            color: #94a3b8;
+        }
+
+        .tx-badge strong {
+            font-size: 1rem;
+            color: #5eead4;
+        }
+
+        /* =========================================================================
+           5. TAB 3: CONTOH SOAL & PEMBAHASAN BERTAHAP (5 SOAL)
+           ========================================================================= */
+        .ex-card {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 16px;
+            padding: 1.35rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .ex-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .ex-num-tag {
+            background: var(--primary);
+            color: #ffffff;
+            font-size: 0.78rem;
+            font-weight: 800;
+            padding: 0.25rem 0.75rem;
+            border-radius: 8px;
+        }
+
+        .ex-topic-tag {
+            background: var(--warm-light);
+            color: var(--warm-accent);
+            border: 1px solid var(--warm-border);
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.2rem 0.7rem;
+            border-radius: 8px;
+        }
+
+        .ex-question {
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: #0f172a;
+            margin-bottom: 1rem;
+            white-space: pre-line;
+        }
+
+        .btn-toggle-sol {
+            background: var(--primary);
+            color: #ffffff;
+            border: none;
+            padding: 0.55rem 1rem;
+            border-radius: 10px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-toggle-sol:hover {
+            background: var(--primary-dark);
+        }
+
+        .ex-solution-box {
+            display: none;
+            margin-top: 1rem;
+            background: #f0fdfa;
+            border-left: 4px solid var(--primary);
+            border-radius: 0 12px 12px 0;
+            padding: 1rem 1.25rem;
+            font-size: 0.88rem;
+        }
+
+        .ex-solution-box.open {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .sol-line {
+            padding-bottom: 0.55rem;
+            margin-bottom: 0.55rem;
+            border-bottom: 1px solid #ccfbf1;
+        }
+
+        .sol-line:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .sol-label {
+            font-weight: 800;
+            color: var(--primary-dark);
+            display: inline-block;
+            min-width: 95px;
+        }
+
+        /* =========================================================================
+           6. TAB 4: LATIHAN SOAL INTERAKTIF (10 BUTIR)
+           ========================================================================= */
+        .student-meta-bar {
+            display: grid;
+            grid-template-columns: 1fr 1fr auto;
+            gap: 1rem;
+            align-items: end;
+            background: var(--primary-light);
+            border: 1px solid var(--primary-border);
+            padding: 1rem;
+            border-radius: 14px;
+            margin-bottom: 1rem;
+        }
+
+        .meta-field label {
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #115e59;
+            margin-bottom: 0.3rem;
+        }
+
+        .meta-field input {
+            width: 100%;
+            padding: 0.55rem 0.85rem;
+            border-radius: 9px;
+            border: 1px solid #5eead4;
+            font-size: 0.9rem;
+            background: #ffffff;
+        }
+
+        .progress-pill {
+            background: #ffffff;
+            border: 1.5px solid var(--primary);
+            padding: 0.55rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            text-align: center;
+        }
+
+        /* Navigasi Nomor Soal Cepat */
+        .q-nav-strip {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-bottom: 1.25rem;
+            padding: 0.75rem;
+            background: #f8fafc;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            align-items: center;
+        }
+
+        .q-nav-dot {
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+            border: 1.5px solid #cbd5e1;
+            background: #ffffff;
+            color: #334155;
+            font-weight: 800;
+            font-size: 0.82rem;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .q-nav-dot.answered {
+            background: var(--primary-light);
+            border-color: var(--primary);
+            color: var(--primary-dark);
+        }
+
+        .q-nav-dot.eval-ok {
+            background: var(--success);
+            border-color: var(--success);
+            color: #ffffff;
+        }
+
+        .q-nav-dot.eval-bad {
+            background: var(--danger);
+            border-color: var(--danger);
+            color: #ffffff;
+        }
+
+        .quiz-card {
+            background: #ffffff;
+            border: 1.5px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 1.35rem;
+            margin-bottom: 1.15rem;
+            scroll-margin-top: 150px;
+        }
+
+        .quiz-card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.65rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .quiz-badge-num {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 800;
+            font-size: 0.85rem;
+            color: var(--primary-dark);
+        }
+
+        .quiz-badge-num span {
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            background: var(--primary-light);
+            border: 1px solid var(--primary-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .quiz-q-text {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: #0f172a;
+            margin-bottom: 0.9rem;
+            white-space: pre-line;
+        }
+
+        .opt-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .opt-btn {
+            width: 100%;
+            text-align: left;
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 11px;
+            padding: 0.7rem 0.95rem;
+            font-size: 0.88rem;
+            color: #334155;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            transition: all 0.15s ease;
+        }
+
+        .opt-btn:hover:not(:disabled) {
+            background: var(--primary-light);
+            border-color: #2dd4bf;
+        }
+
+        .opt-btn.selected {
+            background: var(--primary-light);
+            border-color: var(--primary);
+            color: var(--primary-dark);
+            font-weight: 700;
+        }
+
+        .opt-btn.correct {
+            background: var(--success-bg);
+            border-color: var(--success);
+            color: #14532d;
+            font-weight: 700;
+        }
+
+        .opt-btn.wrong {
+            background: var(--danger-bg);
+            border-color: var(--danger);
+            color: #7f1d1d;
+            font-weight: 700;
+        }
+
+        .opt-left {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .opt-key {
+            width: 26px;
+            height: 26px;
+            border-radius: 7px;
+            background: #ffffff;
+            border: 1px solid #94a3b8;
+            font-size: 0.78rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .opt-btn.selected .opt-key {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
+        }
+
+        .opt-btn.correct .opt-key {
+            background: var(--success);
+            color: #ffffff;
+            border-color: var(--success);
+        }
+
+        .opt-btn.wrong .opt-key {
+            background: var(--danger);
+            color: #ffffff;
+            border-color: var(--danger);
+        }
+
+        .quiz-explanation {
+            margin-top: 0.9rem;
+            padding: 0.85rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            color: #78350f;
+        }
+
+        .quiz-explanation.is-correct {
+            background: var(--success-bg);
+            border-color: #bbf7d0;
+            color: #14532d;
+        }
+
+        .score-banner {
+            display: none;
+            background: linear-gradient(120deg, #115e59 0%, #0f766e 52%, #0369a1 100%);
+            color: #ffffff;
+            border-radius: 18px;
+            padding: 1.75rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-md);
+        }
+
+        .score-banner.show {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.25rem;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .score-box {
+            background: #ffffff;
+            color: var(--primary-dark);
+            padding: 1rem 1.75rem;
+            border-radius: 16px;
+            text-align: center;
+        }
+
+        .score-box .score-num {
+            font-size: 2.75rem;
+            font-weight: 900;
+            line-height: 1.1;
+            display: block;
+        }
+
+        .quiz-controls {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+
+        .btn-check-quiz {
+            background: linear-gradient(90deg, #0f766e, #0369a1);
+            color: #ffffff;
+            border: none;
+            padding: 0.85rem 1.5rem;
+            border-radius: 12px;
+            font-size: 0.92rem;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(15, 118, 110, 0.3);
+        }
+
+        .btn-check-quiz:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .btn-repeat-quiz {
+            background: #e2e8f0;
+            color: #1e293b;
+            border: none;
+            padding: 0.85rem 1.25rem;
+            border-radius: 12px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .alert-banner {
+            display: none;
+            background: #fef3c7;
+            border: 1px solid #f59e0b;
+            color: #92400e;
+            padding: 0.75rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-top: 0.75rem;
+        }
+
+        /* =========================================================================
+           7. FOOTER, RESPONSIF & PRINT STYLESHEET
+           ========================================================================= */
+        footer {
+            background: #ffffff;
+            border-top: 1px solid var(--border-subtle);
+            padding: 1.25rem 1rem;
+            text-align: center;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 860px) {
+            .grid-3, .thermo-4-grid { grid-template-columns: repeat(2, 1fr); }
+            .grid-2, .termox-grid { grid-template-columns: 1fr; }
+            .nav-tabs { grid-template-columns: repeat(2, 1fr); }
+            .student-meta-bar { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 500px) {
+            .thermo-4-grid { grid-template-columns: 1fr; }
+            .termox-4-badges { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media print {
+            header, .nav-tabs, .btn-print, .quiz-controls, .lab-section, .q-nav-strip, footer {
+                display: none !important;
+            }
+            .tab-panel {
+                display: block !important;
+            }
+            body {
+                background: #ffffff !important;
+            }
+            .card, .quiz-card, .ex-card {
+                box-shadow: none !important;
+                border: 1px solid #94a3b8 !important;
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =========================================================================
+         HEADER & IDENTITAS GURU PENYUSUN
+         ========================================================================= -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="brand-wrap">
+                    <div class="brand-icon" aria-hidden="true">🌡️</div>
+                    <div>
+                        <span class="kurikulum-badge">IPA Kelas VII SMP • Kurikulum Merdeka / Fase D</span>
+                        <h1 class="header-title">Bahan Ajar IPA Interaktif — Suhu dan Pengukurannya</h1>
+                        <p class="teacher-credit">Guru Penyusun: <strong>Iin Indriyati</strong></p>
+                    </div>
+                </div>
+                <button class="btn-print" onclick="window.print()" title="Cetak bahan ajar atau simpan sebagai PDF">
+                    🖨️ Cetak / Simpan PDF
+                </button>
+            </div>
+
+            <!-- Navigasi 4 Tab Utama -->
+            <nav class="nav-tabs" role="tablist">
+                <button class="tab-btn active" id="tab-btn-1" onclick="switchTab(1)">
+                    📘 1. Materi &amp; Konsep Suhu
+                </button>
+                <button class="tab-btn" id="tab-btn-2" onclick="switchTab(2)">
+                    🧪 2. Lab Virtual Termometer
+                </button>
+                <button class="tab-btn" id="tab-btn-3" onclick="switchTab(3)">
+                    💡 3. Contoh &amp; Pembahasan (5)
+                </button>
+                <button class="tab-btn" id="tab-btn-4" onclick="switchTab(4)">
+                    ✍️ 4. Latihan Soal (10 Butir)
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =========================================================================
+         KONTEN UTAMA
+         ========================================================================= -->
+    <main class="container">
+
+        <!-- =====================================================================
+             TAB 1: MATERI & KONSEP SUHU
+             ===================================================================== -->
+        <section id="panel-1" class="tab-panel active">
+
+            <!-- 1. Pengertian Suhu & Indra Peraba -->
+            <div class="card">
+                <span class="pill pill-teal">Konsep Dasar Suhu</span>
+                <h2>1. Pengertian Suhu &amp; Mengapa Indra Peraba Tidak Akurat?</h2>
+                <p style="color: #334155; margin-bottom: 1rem;">
+                    <strong>Suhu</strong> adalah besaran pokok yang menyatakan <strong>derajat (tingkat) panas atau dinginnya suatu benda</strong>. Secara mikroskopis, suhu berkaitan erat dengan <strong>energi kinetik rata-rata gerak partikel</strong> penyusun benda: semakin cepat partikel-partikel bergerak, semakin tinggi suhu benda tersebut.
+                </p>
+
+                <div class="grid-2">
+                    <div class="callout-warm">
+                        <h3>✋ Mengapa Tangan Tidak Dapat Menjadi Alat Ukur Suhu?</h3>
+                        <ul style="font-size: 0.87rem; padding-left: 1.15rem; margin-top: 0.35rem;">
+                            <li style="margin-bottom: 0.3rem;"><strong>Bersifat Subjektif (Relatif):</strong> Jika tangan kanan dicelupkan ke air hangat dan tangan kiri ke air es, lalu keduanya dimasukkan ke air kran biasa, tangan kanan merasa dingin sedangkan tangan kiri merasa hangat.</li>
+                            <li style="margin-bottom: 0.3rem;"><strong>Tidak Memiliki Skala Kuantitatif:</strong> Kulit hanya merasakan sensasi panas/dingin, tidak dapat menyatakan nilai derajat secara pasti.</li>
+                            <li><strong>Terbatas &amp; Berbahaya:</strong> Indra peraba tidak mampu mengukur benda yang terlalu panas (air mendidih) atau terlalu dingin (es kering).</li>
+                        </ul>
+                    </div>
+
+                    <div class="callout-teal">
+                        <h3>📏 Alat Ukur Suhu Baku: Termometer</h3>
+                        <p style="font-size: 0.88rem; margin-bottom: 0.5rem;">
+                            Untuk mengukur suhu secara objektif dan akurat digunakan <strong>termometer</strong>. Sebagian besar termometer bekerja berdasarkan prinsip <strong>pemuaian zat</strong> (volume zat cair memuai ketika suhu naik dan menyusut ketika suhu turun).
+                        </p>
+                        <div class="formula-box" style="font-size: 0.96rem; margin: 0.5rem 0 0;">
+                            Besaran Pokok: Suhu &nbsp;|&nbsp; Satuan Internasional (SI): <strong>Kelvin (K)</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Zat Pengisi Termometer (Raksa vs Alkohol) & Jenis Termometer -->
+            <div class="card">
+                <span class="pill pill-blue">Instrumen Pengukuran</span>
+                <h2>2. Perbandingan Zat Pengisi Termometer (Raksa vs Alkohol) &amp; Jenisnya</h2>
+
+                <div class="table-wrap" style="margin-bottom: 1.25rem;">
+                    <table class="sci-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 18%;">Zat Cair</th>
+                                <th style="width: 18%;">Batas Ukur</th>
+                                <th style="width: 34%;">Kelebihan</th>
+                                <th style="width: 30%;">Kekurangan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Air Raksa (Hg)</strong></td>
+                                <td><strong>&minus;39&deg;C s.d. +357&deg;C</strong></td>
+                                <td>
+                                    • Warnanya mengilap sehingga mudah dilihat.<br>
+                                    • Tidak membasahi dinding kaca.<br>
+                                    • Pemuaiannya sangat teratur.<br>
+                                    • Cepat menyesuaikan suhu benda (penghantar panas baik).
+                                </td>
+                                <td>
+                                    • Harganya mahal.<br>
+                                    • <strong>Beracun (toksik)</strong> jika tabung pecah.<br>
+                                    • Tidak dapat mengukur suhu sangat rendah (di bawah &minus;39&deg;C).
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Alkohol (Etanol)</strong><br><em>(diberi pewarna merah/biru)</em></td>
+                                <td><strong>&minus;114&deg;C s.d. +78&deg;C</strong></td>
+                                <td>
+                                    • Harganya lebih murah dan aman.<br>
+                                    • Pemuaiannya besar (lebih peka terhadap perubahan suhu kecil).<br>
+                                    • Dapat mengukur suhu sangat rendah (hingga &minus;114&deg;C, cocok untuk daerah kutub).
+                                </td>
+                                <td>
+                                    • Tidak berwarna (harus diberi zat pewarna).<br>
+                                    • Membasahi dinding kaca.<br>
+                                    • Tidak dapat mengukur suhu tinggi (mendidih pada 78&deg;C).
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Jenis-Jenis Termometer dalam Kehidupan Sehari-hari</h3>
+                <div class="grid-3" style="margin-top: 0.65rem;">
+                    <div class="type-chip">
+                        <strong>🩺 1. Termometer Klinis (Badan)</strong>
+                        <p style="font-size: 0.82rem; color: #475569; margin-top: 0.25rem;">
+                            Skala terbatas <strong>35&deg;C &ndash; 42&deg;C</strong> sesuai rentang suhu tubuh manusia. Memiliki lekukan sempit (konstriksi) agar raksa tidak cepat turun saat dibaca.
+                        </p>
+                    </div>
+                    <div class="type-chip">
+                        <strong>🧪 2. Termometer Laboratorium</strong>
+                        <p style="font-size: 0.82rem; color: #475569; margin-top: 0.25rem;">
+                            Skala lebar (umumnya <strong>&minus;10&deg;C &ndash; 110&deg;C</strong>), pipa kapiler seragam tanpa lekukan sempit untuk mengukur suhu larutan praktikum.
+                        </p>
+                    </div>
+                    <div class="type-chip">
+                        <strong>📟 3. Termometer Digital &amp; Inframerah</strong>
+                        <p style="font-size: 0.82rem; color: #475569; margin-top: 0.25rem;">
+                            Termometer digital memakai sensor termistor dengan layar angka; <em>thermo gun</em> (inframerah) mendeteksi radiasi panas tanpa menyentuh kulit.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Perbandingan 4 Skala Termometer & Rumus Konversi -->
+            <div class="card">
+                <span class="pill pill-warm">Skala Suhu &amp; Konversi Matematis</span>
+                <h2>3. Perbandingan 4 Skala Suhu (Celcius, Reamur, Fahrenheit, Kelvin)</h2>
+                <p style="font-size: 0.9rem; color: #334155;">
+                    Penetapan skala termometer didasarkan pada dua titik acuan pada tekanan udara normal (1 atm), yaitu <strong>Titik Tetap Bawah (TTB)</strong> saat es murni melebur dan <strong>Titik Tetap Atas (TTA)</strong> saat air murni mendidih.
+                </p>
+
+                <div class="table-wrap" style="margin-bottom: 1.25rem;">
+                    <table class="sci-table">
+                        <thead>
+                            <tr>
+                                <th>Skala Termometer</th>
+                                <th>Titik Tetap Bawah (Es Melebur)</th>
+                                <th>Titik Tetap Atas (Air Mendidih)</th>
+                                <th>Jumlah Skala (TTA &minus; TTB)</th>
+                                <th>Angka Perbandingan</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Celcius (&deg;C)</strong></td>
+                                <td>0&deg;C</td>
+                                <td>100&deg;C</td>
+                                <td>100</td>
+                                <td><strong>5</strong></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Reamur (&deg;R)</strong></td>
+                                <td>0&deg;R</td>
+                                <td>80&deg;R</td>
+                                <td>80</td>
+                                <td><strong>4</strong></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Fahrenheit (&deg;F)</strong></td>
+                                <td>32&deg;F</td>
+                                <td>212&deg;F</td>
+                                <td>180</td>
+                                <td><strong>9</strong> <em>(mulai dari 32)</em></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Kelvin (K)</strong> <em>(Satuan SI)</em></td>
+                                <td>273 K</td>
+                                <td>373 K</td>
+                                <td>100</td>
+                                <td><strong>5</strong> <em>(mulai dari 273)</em></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="grid-2">
+                    <div class="callout-teal">
+                        <h3>🔄 Rumus Cepat Konversi Antar 4 Skala</h3>
+                        <div class="formula-box" style="font-size: 1rem; text-align: left; padding-left: 1.25rem;">
+                            • t&deg;C &rarr; t&deg;R = (4 / 5) &times; t<sub>C</sub><br>
+                            • t&deg;C &rarr; t&deg;F = (9 / 5) &times; t<sub>C</sub> + 32<br>
+                            • t&deg;C &rarr; T K = t<sub>C</sub> + 273<br>
+                            • t&deg;F &rarr; t&deg;C = (5 / 9) &times; (t<sub>F</sub> &minus; 32)<br>
+                            • t&deg;R &rarr; t&deg;C = (5 / 4) &times; t<sub>R</sub>
+                        </div>
+                    </div>
+
+                    <div class="callout-blue">
+                        <h3>📐 Rumus Termometer X (Skala Buatan / Tak Berskala)</h3>
+                        <p style="font-size: 0.85rem; margin-bottom: 0.45rem;">
+                            Untuk membandingkan suhu pada <strong>Termometer X</strong> (dengan titik tetap bawah <em>X<sub>b</sub></em> dan titik tetap atas <em>X<sub>a</sub></em>) terhadap <strong>Termometer Celcius</strong> (0&deg;C dan 100&deg;C):
+                        </p>
+                        <div class="formula-box" style="border-color: var(--blue-sci); color: #0c4a6e;">
+                            (X &minus; X<sub>b</sub>) / (X<sub>a</sub> &minus; X<sub>b</sub>) = (C &minus; 0) / (100 &minus; 0)
+                        </div>
+                        <p style="font-size: 0.8rem;">
+                            <em>Keterangan:</em> <strong>X</strong> = suhu yang terbaca pada Termometer X; <strong>C</strong> = suhu yang terbaca pada Termometer Celcius.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- =====================================================================
+             TAB 2: LAB VIRTUAL TERMOMETER & KONVERSI SKALA
+             ===================================================================== -->
+        <section id="panel-2" class="tab-panel">
+
+            <!-- SIMULASI 1: TERMOMETER 4 SKALA SERENTAK -->
+            <div class="lab-section">
+                <span class="pill pill-teal">Laboratorium Virtual 1</span>
+                <h2>Simulasi Termometer 4 Skala Serentak (C, R, F, K)</h2>
+                <p style="font-size: 0.88rem; color: #475569;">
+                    Geser pengatur suhu atau pilih salah satu kondisi acuan di bawah ini untuk mengamati perubahan ketinggian cairan termometer dan hasil konversi pada keempat skala secara bersamaan!
+                </p>
+
+                <!-- Tombol Preset Kondisi Suhu -->
+                <div class="preset-row">
+                    <button class="btn-preset" onclick="setSimTemp(-40)">❄️ Titik Temu C=F (&minus;40&deg;C)</button>
+                    <button class="btn-preset" onclick="setSimTemp(0)">🧊 Es Mencair (0&deg;C)</button>
+                    <button class="btn-preset" onclick="setSimTemp(25)">🌤️ Suhu Ruang (25&deg;C)</button>
+                    <button class="btn-preset" onclick="setSimTemp(37)">🩺 Tubuh Normal (37&deg;C)</button>
+                    <button class="btn-preset" onclick="setSimTemp(39)">🤒 Demam Tinggi (39&deg;C)</button>
+                    <button class="btn-preset" onclick="setSimTemp(100)">♨️ Air Mendidih (100&deg;C)</button>
+                </div>
+
+                <!-- Slider Suhu -->
+                <div class="slider-panel">
+                    <div class="slider-header">
+                        <label for="c-slider" style="font-weight: 800; font-size: 0.92rem; color: #0f172a;">
+                            Atur Suhu Acuan Celcius: <span id="slider-c-val" style="color: var(--primary); font-size: 1.05rem;">37 &deg;C</span>
+                        </label>
+                        <span id="temp-condition-badge" class="temp-status-pill" style="background: #dcfce7; color: #166534;">
+                            🩺 Suhu Tubuh Manusia Normal
+                        </span>
+                    </div>
+                    <input type="range" id="c-slider" class="thermo-slider" min="-40" max="120" step="1" value="37" oninput="updateFourThermometers()">
+                    <div style="display: flex; justify-content: space-between; font-size: 0.74rem; color: #64748b; margin-top: 0.3rem;">
+                        <span>&minus;40&deg;C (Sangat Dingin)</span>
+                        <span>0&deg;C (Titik Beku Air)</span>
+                        <span>37&deg;C (Tubuh)</span>
+                        <span>100&deg;C (Titik Didih Air)</span>
+                        <span>120&deg;C</span>
+                    </div>
+                </div>
+
+                <!-- 4 Tabung Termometer Visual -->
+                <div class="thermo-4-grid">
+                    <!-- 1. Celcius -->
+                    <div class="thermo-card">
+                        <div class="thermo-scale-name" style="color: #5eead4;">CELCIUS (&deg;C)</div>
+                        <div class="thermo-points">TTB: 0&deg; | TTA: 100&deg;</div>
+                        <div class="thermo-tube-wrap">
+                            <div class="thermo-stem">
+                                <div class="thermo-mercury-fill" id="fill-c"></div>
+                            </div>
+                            <div class="thermo-bulb" id="bulb-c"></div>
+                        </div>
+                        <div class="thermo-readout" id="val-c">37,0 &deg;C</div>
+                        <div class="thermo-formula-mini" id="step-c">Acuan Utama = 37 &deg;C</div>
+                    </div>
+
+                    <!-- 2. Reamur -->
+                    <div class="thermo-card">
+                        <div class="thermo-scale-name" style="color: #7dd3fc;">REAMUR (&deg;R)</div>
+                        <div class="thermo-points">TTB: 0&deg; | TTA: 80&deg;</div>
+                        <div class="thermo-tube-wrap">
+                            <div class="thermo-stem">
+                                <div class="thermo-mercury-fill" id="fill-r"></div>
+                            </div>
+                            <div class="thermo-bulb" id="bulb-r"></div>
+                        </div>
+                        <div class="thermo-readout" id="val-r">29,6 &deg;R</div>
+                        <div class="thermo-formula-mini" id="step-r">(4/5) &times; 37 = 29,6 &deg;R</div>
+                    </div>
+
+                    <!-- 3. Fahrenheit -->
+                    <div class="thermo-card">
+                        <div class="thermo-scale-name" style="color: #fdba74;">FAHRENHEIT (&deg;F)</div>
+                        <div class="thermo-points">TTB: 32&deg; | TTA: 212&deg;</div>
+                        <div class="thermo-tube-wrap">
+                            <div class="thermo-stem">
+                                <div class="thermo-mercury-fill" id="fill-f"></div>
+                            </div>
+                            <div class="thermo-bulb" id="bulb-f"></div>
+                        </div>
+                        <div class="thermo-readout" id="val-f">98,6 &deg;F</div>
+                        <div class="thermo-formula-mini" id="step-f">(9/5)&times;37 + 32 = 98,6 &deg;F</div>
+                    </div>
+
+                    <!-- 4. Kelvin -->
+                    <div class="thermo-card">
+                        <div class="thermo-scale-name" style="color: #c4b5fd;">KELVIN (K)</div>
+                        <div class="thermo-points">TTB: 273 K | TTA: 373 K</div>
+                        <div class="thermo-tube-wrap">
+                            <div class="thermo-stem">
+                                <div class="thermo-mercury-fill" id="fill-k"></div>
+                            </div>
+                            <div class="thermo-bulb" id="bulb-k"></div>
+                        </div>
+                        <div class="thermo-readout" id="val-k">310,0 K</div>
+                        <div class="thermo-formula-mini" id="step-k">37 + 273 = 310 K</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SIMULASI 2: KALIBRASI TERMOMETER X (SKALA BUATAN) -->
+            <div class="lab-section" style="border-color: #7dd3fc;">
+                <span class="pill pill-blue">Laboratorium Virtual 2</span>
+                <h2>Kalibrasi Termometer X (Termometer Tak Berskala)</h2>
+                <p style="font-size: 0.88rem; color: #475569; margin-bottom: 1rem;">
+                    Masukkan Titik Tetap Bawah (<em>X<sub>b</sub></em>), Titik Tetap Atas (<em>X<sub>a</sub></em>), dan suhu yang ditunjuk oleh <strong>Termometer X</strong> untuk melihat langkah penyelesaian perbandingannya secara otomatis!
+                </p>
+
+                <div class="termox-grid">
+                    <div class="termox-inputs">
+                        <div class="input-row">
+                            <label for="tx-bottom">1. Titik Tetap Bawah Termometer X (X<sub>b</sub> — Es Melebur):</label>
+                            <input type="number" id="tx-bottom" value="20" oninput="calculateTermoX()">
+                        </div>
+                        <div class="input-row">
+                            <label for="tx-top">2. Titik Tetap Atas Termometer X (X<sub>a</sub> — Air Mendidih):</label>
+                            <input type="number" id="tx-top" value="140" oninput="calculateTermoX()">
+                        </div>
+                        <div class="input-row">
+                            <label for="tx-read">3. Suhu yang Terbaca di Termometer X (&deg;X):</label>
+                            <input type="number" id="tx-read" value="80" oninput="calculateTermoX()">
+                        </div>
+                        <div id="tx-error-msg" style="color: #dc2626; font-size: 0.8rem; font-weight: 700; display: none;">
+                            ⚠️ Titik Tetap Atas (X<sub>a</sub>) harus lebih besar dari Titik Tetap Bawah (X<sub>b</sub>).
+                        </div>
+                    </div>
+
+                    <div class="termox-output">
+                        <div>
+                            <span style="font-size: 0.75rem; font-weight: 800; color: #38bdf8; text-transform: uppercase;">Langkah Perbandingan Skala Otomatis</span>
+                            <div class="termox-steps" id="termox-step-display">
+                                <!-- Diisi otomatis via JS -->
+                            </div>
+                        </div>
+
+                        <div>
+                            <span style="font-size: 0.74rem; color: #cbd5e1; display: block; margin-bottom: 0.45rem;">Hasil Konversi pada Keempat Skala Baku:</span>
+                            <div class="termox-4-badges">
+                                <div class="tx-badge">
+                                    <span>Celcius</span>
+                                    <strong id="tx-res-c">50,0 &deg;C</strong>
+                                </div>
+                                <div class="tx-badge">
+                                    <span>Reamur</span>
+                                    <strong id="tx-res-r">40,0 &deg;R</strong>
+                                </div>
+                                <div class="tx-badge">
+                                    <span>Fahrenheit</span>
+                                    <strong id="tx-res-f">122,0 &deg;F</strong>
+                                </div>
+                                <div class="tx-badge">
+                                    <span>Kelvin</span>
+                                    <strong id="tx-res-k">323,0 K</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- =====================================================================
+             TAB 3: CONTOH SOAL & PEMBAHASAN BERTAHAP (5 BUTIR)
+             ===================================================================== -->
+        <section id="panel-3" class="tab-panel">
+            <div class="card">
+                <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem;">
+                    <div>
+                        <span class="pill pill-teal">Panduan Penyelesaian Bertahap</span>
+                        <h2>Contoh Soal &amp; Pembahasan Lengkap (5 Butir Variatif)</h2>
+                        <p style="font-size: 0.88rem; color: #475569;">
+                            Klik tombol <strong>"Tampilkan Pembahasan"</strong> pada setiap soal untuk melihat langkah penyelesaian runtut.
+                        </p>
+                    </div>
+                    <button class="btn-toggle-sol" id="btn-toggle-all" onclick="toggleAllExamples()">Tampilkan Semua Pembahasan</button>
+                </div>
+
+                <div id="examples-container">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             TAB 4: LATIHAN SOAL INTERAKTIF (10 BUTIR)
+             ===================================================================== -->
+        <section id="panel-4" class="tab-panel">
+            <div class="card">
+                <span class="pill pill-warm">Evaluasi Pemahaman Siswa</span>
+                <h2>Latihan Soal Interaktif — Suhu dan Pengukurannya (10 Butir)</h2>
+                <p style="font-size: 0.88rem; color: #475569; margin-bottom: 1rem;">
+                    Tuliskan nama lengkap dan kelasmu, pilih jawaban A, B, C, atau D untuk kesepuluh soal di bawah ini, lalu tekan tombol <strong>"Periksa &amp; Lihat Nilai"</strong>.
+                </p>
+
+                <!-- Identitas Siswa & Progres -->
+                <div class="student-meta-bar">
+                    <div class="meta-field">
+                        <label for="siswa-nama">Nama Lengkap Siswa:</label>
+                        <input type="text" id="siswa-nama" placeholder="Ketik nama lengkapmu...">
+                    </div>
+                    <div class="meta-field">
+                        <label for="siswa-kelas">Kelas / Nomor Absen:</label>
+                        <input type="text" id="siswa-kelas" placeholder="Contoh: VII-C / 14">
+                    </div>
+                    <div class="progress-pill">
+                        Terjawab: <span id="quiz-progress-count">0 / 10</span>
+                    </div>
+                </div>
+
+                <!-- Navigasi Nomor Soal Cepat -->
+                <div class="q-nav-strip" id="q-nav-strip">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+
+                <!-- Banner Hasil Skor -->
+                <div class="score-banner" id="score-banner">
+                    <div>
+                        <span class="kurikulum-badge">Hasil Evaluasi IPA • Guru: Iin Indriyati</span>
+                        <h2 style="color: #ffffff; margin-top: 0.35rem;" id="score-feedback-title">Luar Biasa!</h2>
+                        <p style="font-size: 0.9rem; color: #ccfbf1;" id="score-student-info">Siswa: -</p>
+                        <p style="font-size: 0.86rem; color: #fef08a; margin-top: 0.3rem;" id="score-breakdown">
+                            Jawaban Benar: 0 | Jawaban Salah: 0
+                        </p>
+                    </div>
+                    <div class="score-box">
+                        <span style="font-size: 0.72rem; font-weight: 800; color: #64748b; text-transform: uppercase;">Nilai Akhir</span>
+                        <span class="score-num" id="score-number">100</span>
+                        <span style="font-size: 0.75rem; font-weight: 700; color: #475569;">Skala 100</span>
+                    </div>
+                </div>
+
+                <!-- Daftar 10 Soal Pilihan Ganda -->
+                <div id="quiz-questions-container">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+
+                <div class="alert-banner" id="quiz-alert"></div>
+
+                <!-- Tombol Aksi Evaluasi -->
+                <div class="quiz-controls">
+                    <button class="btn-repeat-quiz" onclick="repeatQuiz()">🔄 Ulangi Latihan</button>
+                    <button class="btn-check-quiz" id="btn-submit-quiz" onclick="evaluateQuiz()">🎯 Periksa &amp; Lihat Nilai</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================================================================
+         FOOTER
+         ========================================================================= -->
+    <footer>
+        <div class="container">
+            <p><strong>Bahan Ajar IPA Interaktif — Suhu dan Pengukurannya (Kelas VII SMP)</strong> • Disusun oleh <strong>Iin Indriyati</strong></p>
+        </div>
+    </footer>
+
+    <!-- =========================================================================
+         JAVASCRIPT LOGIKA SIMULASI, CONTOH SOAL & EVALUASI INTERAKTIF
+         ========================================================================= -->
+    <script>
+        // =========================================================================
+        // 1. NAVIGASI TAB UTAMA
+        // =========================================================================
+        function switchTab(idx) {
+            for (let i = 1; i <= 4; i++) {
+                document.getElementById(`panel-${i}`).classList.remove('active');
+                document.getElementById(`tab-btn-${i}`).classList.remove('active');
+            }
+            document.getElementById(`panel-${idx}`).classList.add('active');
+            document.getElementById(`tab-btn-${idx}`).classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function fmtID(val, dec = 1) {
+            return val.toFixed(dec).replace('.', ',');
+        }
+
+        // =========================================================================
+        // 2. SIMULASI 1: TERMOMETER 4 SKALA SERENTAK (C, R, F, K)
+        // =========================================================================
+        function setSimTemp(cVal) {
+            document.getElementById('c-slider').value = cVal;
+            updateFourThermometers();
+        }
+
+        function updateFourThermometers() {
+            const c = parseFloat(document.getElementById('c-slider').value);
+            const r = (4 / 5) * c;
+            const f = (9 / 5) * c + 32;
+            const k = c + 273;
+
+            document.getElementById('slider-c-val').innerHTML = `${c} &deg;C`;
+            document.getElementById('val-c').innerHTML = `${fmtID(c, 1)} &deg;C`;
+            document.getElementById('val-r').innerHTML = `${fmtID(r, 1)} &deg;R`;
+            document.getElementById('val-f').innerHTML = `${fmtID(f, 1)} &deg;F`;
+            document.getElementById('val-k').innerHTML = `${fmtID(k, 1)} K`;
+
+            // Update langkah rumus mini di bawah tiap tabung
+            document.getElementById('step-c').innerHTML = `Acuan Utama = ${c} &deg;C`;
+            document.getElementById('step-r').innerHTML = `(4/5) &times; ${c} = ${fmtID(r, 1)} &deg;R`;
+            document.getElementById('step-f').innerHTML = `(9/5)&times;${c} + 32 = ${fmtID(f, 1)} &deg;F`;
+            document.getElementById('step-k').innerHTML = `${c} + 273 = ${fmtID(k, 1)} K`;
+
+            // Tinggi raksa (dari -40°C = 8% hingga 120°C = 96%)
+            const pct = Math.max(8, Math.min(96, ((c + 40) / 160) * 88 + 8));
+
+            // Warna cairan termometer sesuai tingkat suhu (biru dingin -> teal sejuk -> oranye hangat -> merah panas)
+            let fillGrad = 'linear-gradient(180deg, #38bdf8 0%, #0284c7 100%)';
+            let bulbColor = '#0284c7';
+            let bulbGlow = 'rgba(2, 132, 199, 0.6)';
+
+            if (c >= 75) {
+                fillGrad = 'linear-gradient(180deg, #f97316 0%, #dc2626 100%)';
+                bulbColor = '#dc2626';
+                bulbGlow = 'rgba(220, 38, 38, 0.65)';
+            } else if (c >= 30) {
+                fillGrad = 'linear-gradient(180deg, #fbbf24 0%, #ea580c 100%)';
+                bulbColor = '#ea580c';
+                bulbGlow = 'rgba(234, 88, 12, 0.6)';
+            } else if (c > 0) {
+                fillGrad = 'linear-gradient(180deg, #2dd4bf 0%, #0f766e 100%)';
+                bulbColor = '#0f766e';
+                bulbGlow = 'rgba(15, 118, 110, 0.6)';
+            }
+
+            ['c', 'r', 'f', 'k'].forEach(scale => {
+                const fillEl = document.getElementById(`fill-${scale}`);
+                const bulbEl = document.getElementById(`bulb-${scale}`);
+                fillEl.style.height = `${pct}%`;
+                fillEl.style.background = fillGrad;
+                bulbEl.style.background = bulbColor;
+                bulbEl.style.boxShadow = `0 0 12px ${bulbGlow}`;
+            });
+
+            // Badge keterangan kondisi suhu
+            const badge = document.getElementById('temp-condition-badge');
+            if (c === -40) {
+                badge.textContent = '❄️ Titik Temu Angka Sama: −40°C = −40°F';
+                badge.style.background = '#e0f2fe';
+                badge.style.color = '#0369a1';
+            } else if (c < 0) {
+                badge.textContent = '🧊 Di Bawah Titik Beku Air (Es Membeku)';
+                badge.style.background = '#e0f2fe';
+                badge.style.color = '#0369a1';
+            } else if (c === 0) {
+                badge.textContent = '🧊 Titik Tetap Bawah: Es Murni Melebur (0°C)';
+                badge.style.background = '#e0f2fe';
+                badge.style.color = '#0369a1';
+            } else if (c >= 36 && c <= 37) {
+                badge.textContent = '🩺 Suhu Tubuh Manusia Normal (36°C – 37°C)';
+                badge.style.background = '#dcfce7';
+                badge.style.color = '#166534';
+            } else if (c >= 38 && c <= 42) {
+                badge.textContent = '🤒 Kondisi Demam Tubuh Manusia';
+                badge.style.background = '#ffedd5';
+                badge.style.color = '#9a3412';
+            } else if (c === 100) {
+                badge.textContent = '♨️ Titik Tetap Atas: Air Murni Mendidih (100°C)';
+                badge.style.background = '#fee2e2';
+                badge.style.color = '#991b1b';
+            } else if (c > 100) {
+                badge.textContent = '💨 Uap Air Panas (Di Atas Titik Didih)';
+                badge.style.background = '#fee2e2';
+                badge.style.color = '#991b1b';
+            } else {
+                badge.textContent = '🌤️ Suhu Lingkungan / Cairan Hangat';
+                badge.style.background = '#ccfbf1';
+                badge.style.color = '#115e59';
+            }
+        }
+
+        // =========================================================================
+        // 3. SIMULASI 2: KALIBRASI TERMOMETER X (SKALA BUATAN)
+        // =========================================================================
+        function calculateTermoX() {
+            const xb = parseFloat(document.getElementById('tx-bottom').value);
+            const xa = parseFloat(document.getElementById('tx-top').value);
+            const x = parseFloat(document.getElementById('tx-read').value);
+            const errEl = document.getElementById('tx-error-msg');
+            const stepEl = document.getElementById('termox-step-display');
+
+            if (isNaN(xb) || isNaN(xa) || isNaN(x) || xa <= xb) {
+                errEl.style.display = 'block';
+                stepEl.innerHTML = 'Silakan masukkan nilai X<sub>a</sub> yang lebih besar daripada X<sub>b</sub> untuk menghitung perbandingan skala.';
+                return;
+            }
+            errEl.style.display = 'none';
+
+            const spanX = xa - xb;
+            const diffX = x - xb;
+            const c = (diffX / spanX) * 100;
+            const r = (4 / 5) * c;
+            const f = (9 / 5) * c + 32;
+            const k = c + 273;
+
+            stepEl.innerHTML = `
+                <strong>Persamaan Perbandingan Lurus:</strong><br>
+                (X &minus; X<sub>b</sub>) / (X<sub>a</sub> &minus; X<sub>b</sub>) = (C &minus; 0) / (100 &minus; 0)<br>
+                (${x} &minus; ${xb}) / (${xa} &minus; ${xb}) = C / 100<br>
+                ${diffX} / ${spanX} = C / 100 &nbsp;&rarr;&nbsp; C = (${diffX} / ${spanX}) &times; 100 = <strong style="color:#fef08a;">${fmtID(c, 1)} &deg;C</strong>
+            `;
+
+            document.getElementById('tx-res-c').innerHTML = `${fmtID(c, 1)} &deg;C`;
+            document.getElementById('tx-res-r').innerHTML = `${fmtID(r, 1)} &deg;R`;
+            document.getElementById('tx-res-f').innerHTML = `${fmtID(f, 1)} &deg;F`;
+            document.getElementById('tx-res-k').innerHTML = `${fmtID(k, 1)} K`;
+        }
+
+        // =========================================================================
+        // 4. DATA CONTOH SOAL & PEMBAHASAN BERTAHAP (5 BUTIR)
+        // =========================================================================
+        const examplesData = [
+            {
+                num: 1,
+                topic: "Konversi Skala Celcius ke Reamur, Fahrenheit, dan Kelvin",
+                q: "Suhu air hangat di dalam gelas diukur menggunakan termometer Celcius menunjukkan angka 45°C. Nyatakan suhu air tersebut ke dalam skala:\na. Reamur (°R)\nb. Fahrenheit (°F)\nc. Kelvin (K)",
+                dik: "Suhu Celcius (t_C) = 45°C",
+                dit: "a. Suhu Reamur (t_R);   b. Suhu Fahrenheit (t_F);   c. Suhu Kelvin (T_K)",
+                rumus: "t_R = (4/5) × t_C   |   t_F = (9/5) × t_C + 32   |   T_K = t_C + 273",
+                cara: "a. Skala Reamur:\n   t_R = (4 / 5) × 45 = 4 × 9 = 36°R\nb. Skala Fahrenheit:\n   t_F = (9 / 5) × 45 + 32 = (9 × 9) + 32 = 81 + 32 = 113°F\nc. Skala Kelvin:\n   T_K = 45 + 273 = 318 K"
+            },
+            {
+                num: 2,
+                topic: "Konversi Skala Fahrenheit ke Celcius dan Kelvin",
+                q: "Prakiraan cuaca di kota London menunjukkan suhu udara sebesar 59°F. Berapakah suhu udara tersebut jika diukur menggunakan termometer Celcius dan termometer Kelvin?",
+                dik: "Suhu Fahrenheit (t_F) = 59°F",
+                dit: "Suhu dalam skala Celcius (t_C) dan Kelvin (T_K)",
+                rumus: "t_C = (5 / 9) × (t_F − 32)   dan   T_K = t_C + 273",
+                cara: "1. Mengubah Fahrenheit ke Celcius (kurangi 32 terlebih dahulu):\n   t_C = (5 / 9) × (59 − 32)\n   t_C = (5 / 9) × 27 = 5 × 3 = 15°C\n2. Mengubah Celcius ke Kelvin:\n   T_K = 15 + 273 = 288 K"
+            },
+            {
+                num: 3,
+                topic: "Titik Temu Angka Sama Celcius dan Fahrenheit",
+                q: "Pada suhu berapakah termometer skala Celcius dan termometer skala Fahrenheit menunjukkan angka pembacaan yang sama persis? Buktikan dengan perhitungan matematis!",
+                dik: "Angka pembacaan Celcius sama dengan Fahrenheit (t_C = t_F = x)",
+                dit: "Nilai suhu (x) saat t_C = t_F",
+                rumus: "t_F = (9 / 5) × t_C + 32",
+                cara: "Substitusikan t_C = x dan t_F = x ke dalam rumus konversi:\nx = (9 / 5)x + 32\nx − (9 / 5)x = 32\n(5/5)x − (9/5)x = 32\n−(4 / 5)x = 32\nx = 32 × (−5 / 4) = −40\nJadi, kedua termometer menunjukkan angka yang sama pada suhu −40°C = −40°F."
+            },
+            {
+                num: 4,
+                topic: "Perhitungan Termometer X (Skala Buatan)",
+                q: "Sebuah termometer buatan bernama Termometer X memiliki titik tetap bawah 20°X saat es melebur dan titik tetap atas 140°X saat air mendidih. Jika suatu benda diukur dengan Termometer X menunjukkan suhu 80°X, berapakah suhu benda tersebut dalam skala Celcius?",
+                dik: "X_b = 20°X;   X_a = 140°X;   X = 80°X;   TTB Celcius = 0°C;   TTA Celcius = 100°C",
+                dit: "Suhu pada skala Celcius (C)",
+                rumus: "(X − X_b) / (X_a − X_b) = (C − 0) / (100 − 0)",
+                cara: "(80 − 20) / (140 − 20) = C / 100\n60 / 120 = C / 100\n1 / 2 = C / 100\nC = (1 / 2) × 100 = 50°C\nJadi, suhu benda tersebut adalah 50°C."
+            },
+            {
+                num: 5,
+                topic: "Analisis Pemilihan Cairan Termometer pada Suhu Ekstrem",
+                q: "Sebuah tim ekspedisi kutub akan melakukan penelitian di Antartika dengan suhu udara terendah mencapai −65°C. Di laboratorium tersedia dua jenis termometer, yaitu termometer air raksa (titik beku −39°C, titik didih 357°C) dan termometer alkohol berwarna (titik beku −114°C, titik didih 78°C). Termometer manakah yang harus dipilih tim ekspedisi tersebut? Jelaskan alasannya!",
+                dik: "Suhu lingkungan = −65°C;  Titik beku raksa = −39°C;  Titik beku alkohol = −114°C",
+                dit: "Jenis termometer yang tepat untuk suhu −65°C beserta alasannya",
+                rumus: "Syarat cairan termometer: Titik beku cairan < Suhu terendah yang diukur",
+                cara: "1. Jika menggunakan termometer air raksa, pada suhu −65°C raksa sudah membeku (karena titik bekunya −39°C) sehingga tidak dapat bergerak.\n2. Termometer alkohol memiliki titik beku sangat rendah (−114°C), sehingga pada suhu −65°C alkohol masih berwujud cair dan dapat mengukur suhu dengan akurat.\nKesimpulan: Tim ekspedisi harus memilih Termometer Alkohol."
+            }
+        ];
+
+        function renderExamples() {
+            const container = document.getElementById('examples-container');
+            container.innerHTML = examplesData.map((ex, idx) => `
+                <div class="ex-card">
+                    <div class="ex-head">
+                        <span class="ex-num-tag">Contoh Soal #${ex.num}</span>
+                        <span class="ex-topic-tag">${ex.topic}</span>
+                    </div>
+                    <p class="ex-question">${ex.q}</p>
+                    <button class="btn-toggle-sol" id="btn-ex-${idx}" onclick="toggleExample(${idx})">
+                        👁️ Tampilkan Pembahasan
+                    </button>
+                    <div class="ex-solution-box" id="box-ex-${idx}">
+                        <div class="sol-line"><span class="sol-label">Diketahui:</span> ${ex.dik}</div>
+                        <div class="sol-line"><span class="sol-label">Ditanya:</span> ${ex.dit}</div>
+                        <div class="sol-line"><span class="sol-label">Rumus:</span> <strong>${ex.rumus}</strong></div>
+                        <div class="sol-line" style="white-space: pre-line;"><span class="sol-label">Penyelesaian:</span>\n${ex.cara}</div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleExample(idx) {
+            const box = document.getElementById(`box-ex-${idx}`);
+            const btn = document.getElementById(`btn-ex-${idx}`);
+            box.classList.toggle('open');
+            btn.textContent = box.classList.contains('open') ? '🙈 Sembunyikan Pembahasan' : '👁️ Tampilkan Pembahasan';
+        }
+
+        let allExamplesVisible = false;
+        function toggleAllExamples() {
+            allExamplesVisible = !allExamplesVisible;
+            document.getElementById('btn-toggle-all').textContent = allExamplesVisible ? 'Sembunyikan Semua Pembahasan' : 'Tampilkan Semua Pembahasan';
+            examplesData.forEach((_, idx) => {
+                const box = document.getElementById(`box-ex-${idx}`);
+                const btn = document.getElementById(`btn-ex-${idx}`);
+                if (allExamplesVisible) {
+                    box.classList.add('open');
+                    btn.textContent = '🙈 Sembunyikan Pembahasan';
+                } else {
+                    box.classList.remove('open');
+                    btn.textContent = '👁️ Tampilkan Pembahasan';
+                }
+            });
+        }
+
+        // =========================================================================
+        // 5. LATIHAN SOAL INTERAKTIF (10 BUTIR PILIHAN GANDA)
+        // =========================================================================
+        const quizQuestions = [
+            {
+                id: 1,
+                q: "Indra peraba (tangan) manusia tidak dapat digunakan sebagai alat ukur suhu yang handal karena...",
+                opts: [
+                    "Tangan tidak dapat membedakan benda panas dan dingin sama sekali",
+                    "Penilaian suhu oleh tangan bersifat subjektif (relatif) dan tidak memiliki skala angka",
+                    "Kulit manusia hanya peka terhadap benda padat saja",
+                    "Tangan selalu memiliki suhu yang berubah-ubah mengikuti udara"
+                ],
+                ans: 1,
+                exp: "Indra peraba bersifat subjektif (tergantung kondisi awal kulit) dan tidak dapat memberikan nilai pengukuran suhu secara kuantitatif."
+            },
+            {
+                id: 2,
+                q: "Dalam Sistem Internasional (SI), satuan baku untuk besaran suhu adalah...",
+                opts: ["Celcius (°C)", "Reamur (°R)", "Fahrenheit (°F)", "Kelvin (K)"],
+                ans: 3,
+                exp: "Kelvin (K) merupakan satuan standar internasional (SI) untuk besaran pokok suhu dengan titik nol mutlak 0 K."
+            },
+            {
+                id: 3,
+                q: "Berikut ini yang merupakan kelebihan air raksa dibandingkan alkohol sebagai zat pengisi termometer adalah...",
+                opts: [
+                    "Harganya sangat murah dan tidak berbahaya jika tabung pecah",
+                    "Dapat mengukur suhu yang sangat rendah hingga −114°C",
+                    "Warnanya mengilap, tidak membasahi dinding kaca, dan dapat mengukur suhu tinggi hingga 357°C",
+                    "Memiliki titik didih yang rendah sehingga cepat mendidih"
+                ],
+                ans: 2,
+                exp: "Air raksa mengilap mudah dilihat, tidak membasahi dinding kaca, pemuaiannya teratur, serta mampu mengukur suhu tinggi hingga 357°C."
+            },
+            {
+                id: 4,
+                q: "Termometer klinis (termometer badan) memiliki rentang skala khusus antara 35°C hingga 42°C dan dilengkapi lekukan sempit (konstriksi) pada pipa kapilernya dengan tujuan...",
+                opts: [
+                    "Agar air raksa cepat turun kembali setelah diangkat dari tubuh pasien",
+                    "Agar air raksa tidak langsung turun sehingga suhu tubuh dapat dibaca dengan akurat",
+                    "Untuk memperluas batas ukur hingga suhu air mendidih 100°C",
+                    "Supaya termometer dapat digunakan untuk mengukur suhu larutan kimia"
+                ],
+                ans: 1,
+                exp: "Lekukan sempit menahan raksa agar tidak turun sebelum dibaca ketika termometer diangkat dari mulut atau ketiak pasien."
+            },
+            {
+                id: 5,
+                q: "Suhu tubuh seorang anak yang sedang demam terukur sebesar 40°C. Jika dinyatakan dalam skala Reamur, suhu tubuh anak tersebut adalah...",
+                opts: ["32°R", "36°R", "48°R", "50°R"],
+                ans: 0,
+                exp: "t_R = (4 / 5) × t_C = (4 / 5) × 40 = 4 × 8 = 32°R."
+            },
+            {
+                id: 6,
+                q: "Suhu sebuah ruangan ber-AC menunjukkan angka 25°C. Berapakah suhu ruangan tersebut apabila dinyatakan dalam skala Fahrenheit?",
+                opts: ["45°F", "68°F", "77°F", "82°F"],
+                ans: 2,
+                exp: "t_F = (9 / 5) × 25 + 32 = 45 + 32 = 77°F."
+            },
+            {
+                id: 7,
+                q: "Suhu suatu benda terukur sebesar 68°F. Jika suhu benda tersebut diukur menggunakan termometer skala Celcius dan Kelvin, berturut-turut akan menunjukkan angka...",
+                opts: [
+                    "20°C dan 293 K",
+                    "25°C dan 298 K",
+                    "36°C dan 309 K",
+                    "40°C dan 313 K"
+                ],
+                ans: 0,
+                exp: "t_C = (5 / 9) × (68 − 32) = (5 / 9) × 36 = 20°C. Kemudian T_K = 20 + 273 = 293 K."
+            },
+            {
+                id: 8,
+                q: "Perubahan suhu suatu benda sebesar 20°C setara dengan perubahan suhu dalam skala Kelvin sebesar...",
+                opts: ["20 K", "253 K", "293 K", "36 K"],
+                ans: 0,
+                exp: "Jumlah skala antara titik lebur es dan titik didih air pada Celcius (100 − 0 = 100) sama dengan Kelvin (373 − 273 = 100), sehingga selisih suhu ΔT pada Celcius sama dengan selisih suhu pada Kelvin (20°C = 20 K)."
+            },
+            {
+                id: 9,
+                q: "Sebuah termometer X memiliki titik tetap bawah −10°X dan titik tetap atas 110°X. Jika suatu cairan bersuhu 50°C diukur dengan termometer X, angka yang ditunjukkan adalah...",
+                opts: ["40°X", "50°X", "60°X", "70°X"],
+                ans: 1,
+                exp: "(X − (−10)) / (110 − (−10)) = 50 / 100 → (X + 10) / 120 = 1 / 2 → X + 10 = 60 → X = 50°X."
+            },
+            {
+                id: 10,
+                q: "Dua buah termometer yaitu Celcius dan Fahrenheit dicelupkan ke dalam zat cair yang sangat dingin dan ternyata menunjukkan angka yang sama. Suhu zat cair tersebut adalah...",
+                opts: ["−32°", "−40°", "0°", "32°"],
+                ans: 1,
+                exp: "Skala Celcius dan Fahrenheit bertemu pada angka yang sama persis di suhu −40°C = −40°F."
+            }
+        ];
+
+        let selectedAnswers = new Array(quizQuestions.length).fill(null);
+        let isEvaluated = false;
+
+        function renderQuizNav() {
+            const navEl = document.getElementById('q-nav-strip');
+            const labelHtml = `<span style="font-size: 0.78rem; font-weight: 700; color: #475569; margin-right: 0.35rem;">Lompat ke Nomor:</span>`;
+            const dotsHtml = quizQuestions.map((q, idx) => {
+                let cls = 'q-nav-dot';
+                if (!isEvaluated) {
+                    if (selectedAnswers[idx] !== null) cls += ' answered';
+                } else {
+                    cls += selectedAnswers[idx] === q.ans ? ' eval-ok' : ' eval-bad';
+                }
+                return `<button class="${cls}" onclick="scrollToQuestion(${idx})">${q.id}</button>`;
+            }).join('');
+            navEl.innerHTML = labelHtml + dotsHtml;
+        }
+
+        function scrollToQuestion(idx) {
+            const el = document.getElementById(`quiz-card-${idx}`);
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function renderQuiz() {
+            const container = document.getElementById('quiz-questions-container');
+            const keys = ['A', 'B', 'C', 'D'];
+
+            container.innerHTML = quizQuestions.map((q, qIdx) => {
+                const chosen = selectedAnswers[qIdx];
+
+                return `
+                    <div class="quiz-card" id="quiz-card-${qIdx}">
+                        <div class="quiz-card-top">
+                            <div class="quiz-badge-num">
+                                <span>${q.id}</span>
+                                Soal Nomor ${q.id}
+                            </div>
+                            ${chosen !== null && !isEvaluated ? '<span style="font-size: 0.74rem; font-weight: 700; color: #0f766e;">✓ Sudah dipilih</span>' : ''}
+                        </div>
+                        <p class="quiz-q-text">${q.q}</p>
+                        <div class="opt-list">
+                            ${q.opts.map((optText, oIdx) => {
+                                let cls = 'opt-btn';
+                                let badge = '';
+
+                                if (!isEvaluated) {
+                                    if (chosen === oIdx) cls += ' selected';
+                                } else {
+                                    if (oIdx === q.ans) {
+                                        cls += ' correct';
+                                        badge = '✅ Kunci Jawaban';
+                                    } else if (chosen === oIdx && chosen !== q.ans) {
+                                        cls += ' wrong';
+                                        badge = '❌ Pilihanmu';
+                                    }
+                                }
+
+                                return `
+                                    <button class="${cls}" onclick="chooseOption(${qIdx}, ${oIdx})" ${isEvaluated ? 'disabled' : ''}>
+                                        <span class="opt-left">
+                                            <span class="opt-key">${keys[oIdx]}</span>
+                                            <span>${optText}</span>
+                                        </span>
+                                        ${badge ? `<span style="font-size: 0.78rem; font-weight: 800; white-space: nowrap;">${badge}</span>` : ''}
+                                    </button>
+                                `;
+                            }).join('')}
+                        </div>
+
+                        ${isEvaluated ? `
+                            <div class="quiz-explanation ${chosen === q.ans ? 'is-correct' : ''}">
+                                <strong>${chosen === q.ans ? '🎉 Jawaban Benar!' : `💡 Kunci: ${keys[q.ans]} • Pembahasan:`}</strong><br>
+                                ${q.exp}
+                            </div>
+                        ` : ''}
+                    </div>
+                `;
+            }).join('');
+
+            const answeredNum = selectedAnswers.filter(a => a !== null).length;
+            document.getElementById('quiz-progress-count').textContent = `${answeredNum} / 10`;
+            renderQuizNav();
+        }
+
+        function chooseOption(qIdx, oIdx) {
+            if (isEvaluated) return;
+            selectedAnswers[qIdx] = oIdx;
+            document.getElementById('quiz-alert').style.display = 'none';
+            renderQuiz();
+        }
+
+        function evaluateQuiz() {
+            const firstUnanswered = selectedAnswers.findIndex(a => a === null);
+            if (firstUnanswered !== -1) {
+                const alertEl = document.getElementById('quiz-alert');
+                alertEl.style.display = 'block';
+                alertEl.textContent = `⚠️ Soal nomor ${firstUnanswered + 1} belum dijawab. Silakan lengkapi semua 10 soal sebelum memeriksa nilai!`;
+                scrollToQuestion(firstUnanswered);
+                const card = document.getElementById(`quiz-card-${firstUnanswered}`);
+                card.style.borderColor = '#f59e0b';
+                setTimeout(() => { card.style.borderColor = '#e2e8f0'; }, 2000);
+                return;
+            }
+
+            isEvaluated = true;
+            let correctCount = 0;
+            quizQuestions.forEach((q, idx) => {
+                if (selectedAnswers[idx] === q.ans) correctCount++;
+            });
+
+            const wrongCount = quizQuestions.length - correctCount;
+            const finalScore = correctCount * 10;
+
+            const nama = document.getElementById('siswa-nama').value.trim() || 'Siswa Kelas VII';
+            const kelas = document.getElementById('siswa-kelas').value.trim() || '-';
+
+            document.getElementById('score-number').textContent = finalScore;
+            document.getElementById('score-student-info').textContent = `Nama: ${nama}  |  Kelas / Absen: ${kelas}`;
+            document.getElementById('score-breakdown').textContent = `✅ Jawaban Benar: ${correctCount} soal   •   ❌ Jawaban Salah: ${wrongCount} soal`;
+
+            let feedbackTitle = 'Terus Semangat Berlatih!';
+            if (finalScore >= 90) feedbackTitle = '🏆 Istimewa! Pemahamanmu Sangat Baik (Ibu Iin Indriyati)';
+            else if (finalScore >= 75) feedbackTitle = '🌟 Bagus Sekali! Kamu Sudah Tuntas (Ibu Iin Indriyati)';
+            else if (finalScore >= 60) feedbackTitle = '📘 Cukup Baik! Pelajari Kembali Pembahasan di Bawah';
+
+            document.getElementById('score-feedback-title').textContent = feedbackTitle;
+            document.getElementById('score-banner').classList.add('show');
+            document.getElementById('btn-submit-quiz').disabled = true;
+
+            renderQuiz();
+            document.getElementById('score-banner').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function repeatQuiz() {
+            selectedAnswers = new Array(quizQuestions.length).fill(null);
+            isEvaluated = false;
+            document.getElementById('score-banner').classList.remove('show');
+            document.getElementById('quiz-alert').style.display = 'none';
+            document.getElementById('btn-submit-quiz').disabled = false;
+            renderQuiz();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // =========================================================================
+        // 6. INISIALISASI HALAMAN
+        // =========================================================================
+        window.addEventListener('DOMContentLoaded', () => {
+            updateFourThermometers();
+            calculateTermoX();
+            renderExamples();
+            renderQuiz();
+        });
+    </script>
+</body>
+</html>
